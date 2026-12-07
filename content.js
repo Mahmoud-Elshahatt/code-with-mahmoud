@@ -7,7 +7,7 @@ window.SITE_CONTENT = {
   "linkedin": "https://www.linkedin.com/in/mahmoudelshahatt/",
   "github": "https://github.com/MahmoudElshahatt",
   "portfolio": "https://mahmoud-elshahatt-portfolio.vercel.app/",
-  "vodafoneCash": "01002513309",
+  "vodafoneCash": "01042383038",
   "instapay": "01093729626"
  },
  "waMessages": {
