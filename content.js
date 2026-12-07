@@ -559,8 +559,8 @@ window.SITE_CONTENT = {
     "en": "Are lessons online or in person?"
    },
    "a": {
-    "ar": "يمكن ترتيب الدروس أونلاين بالكامل. تواصل معي عبر واتساب لتحديد الأنسب لك.",
-    "en": "Lessons can be arranged fully online. Message me on WhatsApp to find what suits you best."
+    "ar": "الاثنان متاحان: دروس أونلاين من أي مكان، أو حصص حضورية. تواصل معي عبر واتساب لنحدد الأنسب لك.",
+    "en": "Both are available: online lessons from anywhere, or in-person sessions. Message me on WhatsApp to find what suits you best."
    }
   },
   {
