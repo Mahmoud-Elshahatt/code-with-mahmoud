@@ -32,17 +32,17 @@ window.SITE_CONTENT = {
    "nav_faq": "الأسئلة",
    "nav_contact": "تواصل",
    "nav_cta": "ابدأ الآن",
-   "hero_badge": "🚀 تعلّم البرمجة من مطوّر محترف",
+   "hero_badge": "تعلّم البرمجة من مطوّر محترف",
    "hero_title": "تعلّم البرمجة من الصفر إلى <span class=\"hl\">احتراف حقيقي</span>",
-   "hero_lead": "دروس برمجة للأطفال والكبار في مصر — من ألعاب سكراتش وبايثون الممتعة، إلى بناء تطبيق أندرويد حقيقي بلغة كوتلن. تعليم عملي على يد مطوّر شحن أكثر من ٨ تطبيقات على جوجل بلاي.",
+   "hero_lead": "دروس برمجة للأطفال وطلاب الثانوية في مصر — من ألعاب سكراتش وبايثون الممتعة إلى فهم حقيقي لمنهج البرمجة. تعليم عملي على يد مطوّر شحن أكثر من ٨ تطبيقات على جوجل بلاي.",
    "hero_cta1": "إحجز أول حصة دلوقتي",
    "hero_cta2": "تصفّح الدورات",
-   "hero_b1": "✅ بدون خبرة سابقة",
-   "hero_b2": "🎯 مشاريع عملية",
-   "hero_b3": "📱 أدوات حديثة",
+   "hero_b1": "بدون خبرة سابقة",
+   "hero_b2": "مشاريع عملية",
+   "hero_b3": "أدوات حديثة",
    "courses_eyebrow": "الدورات والأسعار",
    "courses_title": "اختر المسار المناسب لك",
-   "courses_sub": "ثلاثة مسارات مصمّمة بعناية — للأطفال، للكبار، ولطلاب الثانوية. اشترك مباشرة عبر واتساب.",
+   "courses_sub": "مسارات مصمّمة بعناية — للأطفال، لطلاب الثانوية، ودروس مسجّلة تشاهدها في أي وقت. اشترك مباشرة عبر واتساب.",
    "enroll": "اشترك الآن",
    "why_eyebrow": "لماذا تتعلّم معي",
    "why_title": "خبرة صناعة حقيقية — لا مجرد نظريات",
@@ -55,7 +55,7 @@ window.SITE_CONTENT = {
    "gal_sub": "ألعاب وتطبيقات حقيقية بناها الطلاب خلال الدورات — اضغط على أي عمل لعرضه بحجم أكبر.",
    "rev_eyebrow": "آراء الطلاب",
    "rev_title": "ماذا قال طلابي؟",
-   "rev_sub": "آراء من طلابي بعد كل جلسة، حتى تتأكد قبل ما تبدأ رحلتك 😉",
+   "rev_sub": "آراء من طلابي بعد كل جلسة، حتى تتأكد قبل ما تبدأ رحلتك",
    "rev_prev": "السابق",
    "rev_next": "التالي",
    "lb_close": "إغلاق",
@@ -78,7 +78,7 @@ window.SITE_CONTENT = {
    "pay_ip": "إنستا باي",
    "pay_note": "بعد التحويل، أرسل صورة الإيصال على واتساب لتأكيد الاشتراك.",
    "copy": "نسخ",
-   "copied": "تم النسخ ✓",
+   "copied": "تم النسخ",
    "foot": "© 2026 محمود الشحات — تعلّم البرمجة. جميع الحقوق محفوظة."
   },
   "en": {
@@ -92,17 +92,17 @@ window.SITE_CONTENT = {
    "nav_faq": "FAQ",
    "nav_contact": "Contact",
    "nav_cta": "Start Now",
-   "hero_badge": "🚀 Learn coding from a professional developer",
+   "hero_badge": "Learn coding from a professional developer",
    "hero_title": "Learn to code from zero to <span class=\"hl\">real mastery</span>",
-   "hero_lead": "Programming lessons for kids and adults in Egypt — from fun Scratch & Python games to building a real Android app in Kotlin. Hands-on teaching from a developer who shipped 8+ apps on Google Play.",
+   "hero_lead": "Programming lessons for kids and secondary students in Egypt — from fun Scratch & Python games to truly understanding the school curriculum. Hands-on teaching from a developer who shipped 8+ apps on Google Play.",
    "hero_cta1": "Book Your First Lesson Now",
    "hero_cta2": "Browse Courses",
-   "hero_b1": "✅ No experience needed",
-   "hero_b2": "🎯 Real projects",
-   "hero_b3": "📱 Modern tools",
+   "hero_b1": "No experience needed",
+   "hero_b2": "Real projects",
+   "hero_b3": "Modern tools",
    "courses_eyebrow": "Courses & Pricing",
    "courses_title": "Choose the right path for you",
-   "courses_sub": "Three carefully designed tracks — for kids, adults, and secondary students. Enroll directly via WhatsApp.",
+   "courses_sub": "Carefully designed tracks — for kids, for secondary students, and recorded lessons you can watch anytime. Enroll directly via WhatsApp.",
    "enroll": "Enroll Now",
    "why_eyebrow": "Why learn with me",
    "why_title": "Real industry experience — not just theory",
@@ -115,7 +115,7 @@ window.SITE_CONTENT = {
    "gal_sub": "Real games and apps students built during the courses — tap any work to view it larger.",
    "rev_eyebrow": "Student Reviews",
    "rev_title": "What my students say",
-   "rev_sub": "Real reviews from my students after every session — so you can be sure before you start your journey 😉",
+   "rev_sub": "Real reviews from my students after every session — so you can be sure before you start your journey",
    "rev_prev": "Previous",
    "rev_next": "Next",
    "lb_close": "Close",
@@ -138,7 +138,7 @@ window.SITE_CONTENT = {
    "pay_ip": "InstaPay",
    "pay_note": "After transferring, send the receipt screenshot on WhatsApp to confirm your enrollment.",
    "copy": "Copy",
-   "copied": "Copied ✓",
+   "copied": "Copied",
    "foot": "© 2026 Mahmoud Elshahatt — Learn Programming. All rights reserved."
   }
  },
@@ -178,126 +178,6 @@ window.SITE_CONTENT = {
  ],
  "courses": [
   {
-   "id": "kids",
-   "style": "kids",
-   "icon": "🧒🚀",
-   "badge": {
-    "ar": "الأكثر متعة 🎮",
-    "en": "Most Fun 🎮"
-   },
-   "tag": {
-    "ar": "للأطفال (6–13 سنة)",
-    "en": "For Kids (ages 6–13)"
-   },
-   "title": {
-    "ar": "البرمجة للأطفال",
-    "en": "Programming for Kids"
-   },
-   "note": {
-    "ar": "",
-    "en": ""
-   },
-   "stack": {
-    "ar": "Scratch + Python",
-    "en": "Scratch + Python"
-   },
-   "price": "400",
-   "priceText": {
-    "ar": "",
-    "en": ""
-   },
-   "per": {
-    "ar": "ج.م / شهريًا",
-    "en": "EGP / month"
-   },
-   "duration": {
-    "ar": "⏳ مدة الدورة: 3 أشهر",
-    "en": "⏳ Duration: 3 months"
-   },
-   "features": [
-    {
-     "ar": "تعلّم ممتع قائم على الألعاب",
-     "en": "Fun, game-based learning"
-    },
-    {
-     "ar": "يبني الطفل ألعابًا حقيقية مثل Flappy Bird و Catch the Apple و Mario",
-     "en": "Kids build real games like Flappy Bird, Catch the Apple & Mario"
-    },
-    {
-     "ar": "لا يحتاج أي خبرة سابقة",
-     "en": "No prior experience needed"
-    },
-    {
-     "ar": "تنمية التفكير المنطقي والإبداع",
-     "en": "Builds logical thinking & creativity"
-    }
-   ],
-   "waMessage": {
-    "ar": "مرحبًا محمود، أريد الاشتراك في دورة «البرمجة للأطفال» (Scratch + Python).",
-    "en": "Hi Mahmoud, I'd like to enroll in the 'Programming for Kids' course (Scratch + Python)."
-   }
-  },
-  {
-   "id": "adults",
-   "style": "adults",
-   "icon": "👨‍💻📱",
-   "badge": {
-    "ar": "احترافي 💼",
-    "en": "Professional 💼"
-   },
-   "tag": {
-    "ar": "للكبار والمبتدئين",
-    "en": "For Adults & Beginners"
-   },
-   "title": {
-    "ar": "البرمجة للكبار",
-    "en": "Programming for Adults"
-   },
-   "note": {
-    "ar": "",
-    "en": ""
-   },
-   "stack": {
-    "ar": "Kotlin + Android Development",
-    "en": "Kotlin + Android Development"
-   },
-   "price": "500",
-   "priceText": {
-    "ar": "",
-    "en": ""
-   },
-   "per": {
-    "ar": "ج.م / شهريًا",
-    "en": "EGP / month"
-   },
-   "duration": {
-    "ar": "⏳ مدة الدورة: 3 أشهر",
-    "en": "⏳ Duration: 3 months"
-   },
-   "features": [
-    {
-     "ar": "من أساسيات كوتلن إلى بناء ونشر تطبيق أندرويد حقيقي",
-     "en": "From Kotlin basics to building & publishing a real Android app"
-    },
-    {
-     "ar": "مشاريع عملية بأسلوب احترافي",
-     "en": "Hands-on, professional-style projects"
-    },
-    {
-     "ar": "أدوات حديثة مثل Jetpack Compose و XML ومكتبات Jetpack الحديثة",
-     "en": "Modern tools like Jetpack Compose, XML & Jetpack libraries"
-    },
-    {
-     "ar": "إرشاد مبني على خبرة صناعة حقيقية",
-     "en": "Mentoring grounded in real industry experience"
-    }
-   ],
-   "waMessage": {
-    "ar": "مرحبًا محمود، أريد الاشتراك في دورة «البرمجة للكبار» (Kotlin + Android).",
-    "en": "Hi Mahmoud, I'd like to enroll in the 'Programming for Adults' course (Kotlin + Android)."
-   }
-  },
-  {
    "id": "school",
    "style": "school",
    "icon": "🎓📚",
@@ -331,8 +211,8 @@ window.SITE_CONTENT = {
     "en": ""
    },
    "duration": {
-    "ar": "⏳ حسب احتياج الطالب",
-    "en": "⏳ Based on the student's needs"
+    "ar": "مواعيد مرنة — أونلاين وحضوري",
+    "en": "Flexible schedule — online & in person"
    },
    "features": [
     {
@@ -358,6 +238,66 @@ window.SITE_CONTENT = {
    }
   },
   {
+   "id": "kids",
+   "style": "kids",
+   "icon": "🧒🚀",
+   "badge": {
+    "ar": "الأكثر متعة",
+    "en": "Most Fun"
+   },
+   "tag": {
+    "ar": "للأطفال (6–13 سنة)",
+    "en": "For Kids (ages 6–13)"
+   },
+   "title": {
+    "ar": "البرمجة للأطفال",
+    "en": "Programming for Kids"
+   },
+   "note": {
+    "ar": "",
+    "en": ""
+   },
+   "stack": {
+    "ar": "Scratch + Python",
+    "en": "Scratch + Python"
+   },
+   "price": "450",
+   "priceText": {
+    "ar": "",
+    "en": ""
+   },
+   "per": {
+    "ar": "ج.م / شهريًا",
+    "en": "EGP / month"
+   },
+   "duration": {
+    "ar": "مدة الدورة: 3 أشهر",
+    "en": "Duration: 3 months"
+   },
+   "features": [
+    {
+     "ar": "تعلّم ممتع قائم على الألعاب",
+     "en": "Fun, game-based learning"
+    },
+    {
+     "ar": "يبني الطفل ألعابًا حقيقية مثل Flappy Bird و Catch the Apple و Mario",
+     "en": "Kids build real games like Flappy Bird, Catch the Apple & Mario"
+    },
+    {
+     "ar": "لا يحتاج أي خبرة سابقة",
+     "en": "No prior experience needed"
+    },
+    {
+     "ar": "تنمية التفكير المنطقي والإبداع",
+     "en": "Builds logical thinking & creativity"
+    }
+   ],
+   "waMessage": {
+    "ar": "مرحبًا محمود، أريد الاشتراك في دورة «البرمجة للأطفال» (Scratch + Python).",
+    "en": "Hi Mahmoud, I'd like to enroll in the 'Programming for Kids' course (Scratch + Python)."
+   }
+  },
+  {
    "id": "videos",
    "style": "videos",
    "icon": "🐱🎬",
@@ -374,7 +314,7 @@ window.SITE_CONTENT = {
     "en": "Recorded Scratch Lessons"
    },
    "note": {
-    "ar": "🎥 أكثر من 10 فيديوهات مسجّلة",
+    "ar": "أكثر من 10 فيديوهات مسجّلة",
     "en": "10+ recorded videos included"
    },
    "stack": {
@@ -391,7 +331,7 @@ window.SITE_CONTENT = {
     "en": "EGP / one-time"
    },
    "duration": {
-    "ar": "⏳ اشتراك مدى الحياة",
+    "ar": "اشتراك مدى الحياة",
     "en": "Lifetime access"
    },
    "features": [
@@ -513,66 +453,6 @@ window.SITE_CONTENT = {
     "ar": "Scratch · أطفال",
     "en": "Scratch · Kids"
    }
-  },
-  {
-   "icon": "🧮",
-   "title": {
-    "ar": "تطبيق آلة حاسبة",
-    "en": "Calculator App"
-   },
-   "desc": {
-    "ar": "أول تطبيق بسيط وسهل: أزرار وعمليات حسابية — بداية مثالية لفهم بناء الواجهات.",
-    "en": "A simple, easy first app: buttons and arithmetic — the perfect start to understanding UI building."
-   },
-   "tag": {
-    "ar": "Kotlin · كبار",
-    "en": "Kotlin · Adults"
-   }
-  },
-  {
-   "icon": "📱",
-   "title": {
-    "ar": "تطبيق Family App",
-    "en": "Family App"
-   },
-   "desc": {
-    "ar": "من أول شاشة حتى استخدامه على هاتفك، باستخدام كوتلن وأحدث أدوات تطوير الهاتف.",
-    "en": "From the first screen to running it on your own phone, using Kotlin & Jetpack Compose."
-   },
-   "tag": {
-    "ar": "Kotlin · كبار",
-    "en": "Kotlin · Adults"
-   }
-  },
-  {
-   "icon": "🌦️",
-   "title": {
-    "ar": "تطبيق الطقس",
-    "en": "Weather App"
-   },
-   "desc": {
-    "ar": "يتصل بـ API حقيقي لعرض حالة الطقس — يتعلّم الطالب الشبكات وعرض البيانات.",
-    "en": "Connects to a real API to show live weather — students learn networking and data display."
-   },
-   "tag": {
-    "ar": "Kotlin · كبار",
-    "en": "Kotlin · Adults"
-   }
-  },
-  {
-   "icon": "✅",
-   "title": {
-    "ar": "تطبيق المهام والملاحظات",
-    "en": "Tasks & Notes App"
-   },
-   "desc": {
-    "ar": "حفظ المهام محليًا على الهاتف مع إضافة وحذف وتعديل — أساسيات قواعد البيانات.",
-    "en": "Save tasks locally on the phone with add, edit and delete — the basics of databases."
-   },
-   "tag": {
-    "ar": "Kotlin · كبار",
-    "en": "Kotlin · Adults"
-   }
   }
  ],
  "gallery": [
@@ -606,22 +486,6 @@ window.SITE_CONTENT = {
    "desc": {
     "ar": "لعبة بنقاط وأشكال ولمس للقرش — من تنفيذ الطلاب في سكراتش.",
     "en": "A game with score, shapes and shark-touch detection — built by students in Scratch."
-   }
-  },
-  {
-   "image": "gallery/family-app.png",
-   "icon": "📱",
-   "tag": {
-    "ar": "Kotlin · كبار",
-    "en": "Kotlin · Adults"
-   },
-   "title": {
-    "ar": "تطبيق أفراد العائلة",
-    "en": "Family Members App"
-   },
-   "desc": {
-    "ar": "تطبيق أندرويد لإدارة أفراد العائلة بواجهة عربية — مبني بلغة كوتلن.",
-    "en": "An Android app to manage family members with an Arabic UI — built with Kotlin."
    }
   }
  ],
@@ -677,15 +541,7 @@ window.SITE_CONTENT = {
    "age": "9 سنوات"
   }
  ],
- "skills": [
-  "Kotlin",
-  "Java",
-  "Python",
-  "Jetpack Compose",
-  "XML",
-  "Clean Architecture",
-  "MVVM / MVI"
- ],
+ "skills": [],
  "faq": [
   {
    "q": {
@@ -693,8 +549,8 @@ window.SITE_CONTENT = {
     "en": "Does the course need prior experience?"
    },
    "a": {
-    "ar": "لا. كل المسارات تبدأ من الصفر، سواء للأطفال أو الكبار، ونتدرّج خطوة بخطوة.",
-    "en": "No. Every track starts from zero — for kids and adults alike — and we progress step by step."
+    "ar": "لا. كل المسارات تبدأ من الصفر، ونتدرّج خطوة بخطوة.",
+    "en": "No. Every track starts from zero, and we progress step by step."
    }
   },
   {
@@ -723,8 +579,8 @@ window.SITE_CONTENT = {
     "en": "How long is the course?"
    },
    "a": {
-    "ar": "دورتا الأطفال والكبار مدتهما 3 أشهر لكل منهما. أما دعم الثانوية فيكون حسب احتياج الطالب.",
-    "en": "The kids and adults courses are 3 months each. Secondary-school support is based on the student's needs."
+    "ar": "دورة الأطفال مدتها 3 أشهر، والدروس المسجّلة متاحة مدى الحياة، أما دعم الثانوية فيكون حسب احتياج الطالب.",
+    "en": "The kids course is 3 months, the recorded lessons are yours for life, and secondary-school support is based on the student's needs."
    }
   },
   {
@@ -733,8 +589,8 @@ window.SITE_CONTENT = {
     "en": "What will the student actually build?"
    },
    "a": {
-    "ar": "الأطفال يبنون ألعابًا حقيقية، والكبار يبنون وينشرون تطبيق أندرويد كامل على جوجل بلاي.",
-    "en": "Kids build real games, and adults build & publish a complete Android app on Google Play."
+    "ar": "الأطفال يبنون ألعابًا حقيقية مثل Flappy Bird و Mario، وطلاب الثانوية يحلّون تمارين المنهج بشكل عملي.",
+    "en": "Kids build real games like Flappy Bird and Mario, and secondary students work through the curriculum exercises hands-on."
    }
   }
  ]
